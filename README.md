@@ -10,8 +10,7 @@ Needs Node 18.11 or newer.
 
 ```bash
 npm run install:all   # installs root, server and client deps
-npm run dev           # API on :5050, React on :5173
-```
+npm run dev           
 
 Open http://localhost:5173
 
