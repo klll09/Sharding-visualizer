@@ -7,8 +7,6 @@ An interactive demo of **database sharding**. Users are split across shards by `
 
 ![Sharding Visualizer](docs/screenshot.png)
 
----
-
 ## What is sharding?
 
 When one database can no longer keep up with your users (too many writes, too much data, backups that take hours), you split the table across several databases. Each one holds part of the rows and is called a **shard**. A **router** looks at each request and decides which shard should handle it.
